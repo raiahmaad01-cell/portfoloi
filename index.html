@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmad — Software Engineer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- LOADER -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <span>A</span>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header id="header">
+        <a href="#home" class="logo">AHMAD<span>.</span></a>
+        <nav id="nav">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#bio" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <!-- HOME -->
+    <section class="home" id="home">
+        <div class="home-bg-text">SE</div>
+        <div class="home-content">
+            <p class="home-tag">Software Engineering Student</p>
+            <h1>Hello, I'm<br><span class="name-highlight">Ahmad</span></h1>
+            <p class="home-desc">I build responsive, elegant digital experiences — bridging design and engineering with clean code and modern technology.</p>
+            <div class="home-actions">
+                <a href="#contact" class="btn-primary">Get In Touch</a>
+                <a href="#bio" class="btn-outline">Learn More</a>
+            </div>
+            <div class="social-strip">
+                <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="social-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+        <div class="home-visual">
+            <div class="portrait-wrap">
+                <div class="portrait-ring ring-1"></div>
+                <div class="portrait-ring ring-2"></div>
+                <div class="portrait-img">
+                    <img src="image.jpg" alt="Ahmad">
+                </div>
+                <div class="portrait-badge">
+                    <i class="fa-solid fa-code"></i>
+                    <span>Open to Work</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-hint">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- BIO -->
+    <section id="bio" class="section-pad">
+        <div class="container">
+            <div class="section-label">01 — About Me</div>
+            <h2 class="section-heading">Who Am I?</h2>
+            <div class="bio-grid">
+                <div class="bio-img-wrap reveal">
+                    <img src="image.jpg" alt="Ahmad">
+                    <div class="bio-img-accent"></div>
+                </div>
+                <div class="bio-text reveal-right">
+                    <p class="bio-intro">My name is <strong>Ahmad</strong>. I'm a Software Engineering student with a strong passion for creating elegant web solutions that make a real difference.</p>
+                    <p>I enjoy building responsive websites, learning new technologies, and solving real-world problems through thoughtful programming and clean architecture.</p>
+                    <p>Currently focused on mastering <strong>HTML, CSS, JavaScript</strong> and modern web frameworks to become a well-rounded full-stack developer.</p>
+                    <div class="bio-stats">
+                        <div class="stat">
+                            <span class="stat-num">3+</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num">2+</span>
+                            <span class="stat-label">Years Learning</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num">6</span>
+                            <span class="stat-label">Technologies</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section-pad alt-bg">
+        <div class="container">
+            <div class="section-label">02 — Expertise</div>
+            <h2 class="section-heading">My Skills</h2>
+
+            <div class="skills-block">
+                <h3 class="skills-category">Technical Skills</h3>
+                <div class="skills-grid">
+                    <div class="skill-item reveal">
+                        <div class="skill-top">
+                            <div class="skill-icon-wrap"><i class="fa-brands fa-html5"></i></div>
+                            <div>
+                                <h4>HTML</h4>
+                                <span class="skill-level">Advanced</span>
+                            </div>
+                            <span class="skill-pct">90%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div>
+                    </div>
+                    <div class="skill-item reveal">
+                        <div class="skill-top">
+                            <div class="skill-icon-wrap"><i class="fa-brands fa-css3-alt"></i></div>
+                            <div>
+                                <h4>CSS</h4>
+                                <span class="skill-level">Advanced</span>
+                            </div>
+                            <span class="skill-pct">85%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+                    </div>
+                    <div class="skill-item reveal">
+                        <div class="skill-top">
+                            <div class="skill-icon-wrap"><i class="fa-brands fa-js"></i></div>
+                            <div>
+                                <h4>JavaScript</h4>
+                                <span class="skill-level">Intermediate</span>
+                            </div>
+                            <span class="skill-pct">70%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+                    </div>
+                    <div class="skill-item reveal">
+                        <div class="skill-top">
+                            <div class="skill-icon-wrap"><i class="fa-brands fa-python"></i></div>
+                            <div>
+                                <h4>Python</h4>
+                                <span class="skill-level">Intermediate</span>
+                            </div>
+                            <span class="skill-pct">75%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+                    </div>
+                    <div class="skill-item reveal">
+                        <div class="skill-top">
+                            <div class="skill-icon-wrap"><i class="fa-solid fa-code"></i></div>
+                            <div>
+                                <h4>C++</h4>
+                                <span class="skill-level">Intermediate</span>
+                            </div>
+                            <span class="skill-pct">65%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:65%"></div></div>
+                    </div>
+                    <div class="skill-item reveal">
+                        <div class="skill-top">
+                            <div class="skill-icon-wrap"><i class="fa-brands fa-git-alt"></i></div>
+                            <div>
+                                <h4>Git</h4>
+                                <span class="skill-level">Intermediate</span>
+                            </div>
+                            <span class="skill-pct">70%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skills-block" style="margin-top:6rem">
+                <h3 class="skills-category">Soft Skills</h3>
+                <div class="soft-grid">
+                    <div class="soft-item reveal"><i class="fa-solid fa-comments"></i><span>Communication</span></div>
+                    <div class="soft-item reveal"><i class="fa-solid fa-people-group"></i><span>Teamwork</span></div>
+                    <div class="soft-item reveal"><i class="fa-solid fa-lightbulb"></i><span>Problem Solving</span></div>
+                    <div class="soft-item reveal"><i class="fa-solid fa-clock"></i><span>Time Management</span></div>
+                    <div class="soft-item reveal"><i class="fa-solid fa-arrows-rotate"></i><span>Adaptability</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section-pad">
+        <div class="container">
+            <div class="section-label">03 — Journey</div>
+            <h2 class="section-heading">Experience</h2>
+            <div class="timeline">
+                <div class="tl-item reveal">
+                    <div class="tl-dot"></div>
+                    <div class="tl-year">2023 — Present</div>
+                    <div class="tl-card">
+                        <h3>Software Engineering Student</h3>
+                        <h4>University</h4>
+                        <p>Studying core concepts of software engineering, data structures, algorithms, and web development. Building a strong theoretical and practical foundation.</p>
+                    </div>
+                </div>
+                <div class="tl-item reveal">
+                    <div class="tl-dot"></div>
+                    <div class="tl-year">2024</div>
+                    <div class="tl-card">
+                        <h3>Web Development Projects</h3>
+                        <h4>Personal Projects</h4>
+                        <p>Built multiple responsive websites using HTML, CSS and JavaScript including this portfolio. Focused on clean code, performance, and UX best practices.</p>
+                    </div>
+                </div>
+                <div class="tl-item reveal">
+                    <div class="tl-dot"></div>
+                    <div class="tl-year">2024</div>
+                    <div class="tl-card">
+                        <h3>Freelance Web Designer</h3>
+                        <h4>Self Employed</h4>
+                        <p>Designed and developed websites for small businesses and individuals in the local community. Delivered client-focused solutions on time and within scope.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section-pad alt-bg">
+        <div class="container">
+            <div class="section-label">04 — Let's Connect</div>
+            <h2 class="section-heading">Contact Info</h2>
+            <p class="contact-intro">Have a project in mind or want to collaborate? Feel free to reach out — I'd love to hear from you.</p>
+            <div class="contact-grid">
+                <a href="mailto:ahmad4455@gmail.com" class="contact-card reveal">
+                    <div class="cc-icon"><i class="fa-solid fa-envelope"></i></div>
+                    <div class="cc-info">
+                        <h4>Email</h4>
+                        <p>ahmad4455@gmail.com</p>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square cc-arrow"></i>
+                </a>
+                <a href="tel:+920312345678" class="contact-card reveal">
+                    <div class="cc-icon"><i class="fa-solid fa-phone"></i></div>
+                    <div class="cc-info">
+                        <h4>Phone</h4>
+                        <p>+92 0312 345678</p>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square cc-arrow"></i>
+                </a>
+                <div class="contact-card reveal">
+                    <div class="cc-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="cc-info">
+                        <h4>Location</h4>
+                        <p>Lahore, Pakistan</p>
+                    </div>
+                </div>
+                <a href="https://www.linkedin.com/in/rai-m-ahmad-730a583a7/" target="_blank" class="contact-card reveal">
+                    <div class="cc-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                    <div class="cc-info">
+                        <h4>LinkedIn</h4>
+                        <p>linkedin.com/in/ahmad</p>
+                        
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square cc-arrow"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TODO -->
+    <section id="todo" class="section-pad">
+        <div class="container">
+            <div class="section-label">05 — Productivity</div>
+            <h2 class="section-heading">My Tasks</h2>
+            <div class="todo-wrapper">
+                <div class="todo-input-row">
+                    <input type="text" id="taskInput" placeholder="Add a new task..." />
+                    <button onclick="addTask()"><i class="fa-solid fa-plus"></i> Add</button>
+                </div>
+                <div class="filter-row">
+                    <button onclick="setFilter('all', this)" class="filter-btn active">All</button>
+                    <button onclick="setFilter('active', this)" class="filter-btn">Active</button>
+                    <button onclick="setFilter('done', this)" class="filter-btn">Done</button>
+                </div>
+                <p id="stats"></p>
+                <ul id="todoList"></ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2024 Ahmad. Crafted with <i class="fa-solid fa-heart"></i> in Lahore, Pakistan.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
